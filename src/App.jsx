@@ -57,7 +57,7 @@ function App() {
       headingColor: '#5a3200',
       description: 'Witness the union of two souls as we step into eternity.',
       date: '25 July 2026',
-      time: '10:00 AM Onwards',
+      time: '10:30 AM Onwards',
       venue: 'Khaleej Auditorium, Vengara',
       mapsUrl: 'https://maps.app.goo.gl/rEiW9NvWRA2p5gvm6'
     }
