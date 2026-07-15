@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { fadeUp, scaleIn } from '../animations';
+import { body } from 'framer-motion/client';
 
 export default function HeroSlide() {
   const goldShimmerStyle = {
@@ -43,7 +44,7 @@ export default function HeroSlide() {
         display: 'flex',
         flexDirection: 'column',
         height: '100%',
-        justifyContent: 'space-between',
+        justifyContent: 'flex-end',
         padding: '24px 0'
       }}>
         {/* TOP — PV logo + subtitle */}
@@ -52,7 +53,7 @@ export default function HeroSlide() {
           initial='hidden'
           whileInView='visible'
           viewport={{ once: true, margin: '-80px' }}
-          style={{ padding: '36px 24px 0', textAlign: 'center' }}
+          style={{ padding: '130px 24px 0', textAlign: 'center' }}
         >
           <div style={{
             width: '70px',
@@ -68,26 +69,23 @@ export default function HeroSlide() {
           }}>
             <span style={{
               fontFamily: "'Great Vibes', cursive",
-              fontSize: '1.8rem',
-              color: '#fdf8f0'
+              fontSize: '1.2rem',
+              color: '#4e1c1cff'
             }}>
               H & N
             </span>
           </div>
           <p style={{
             fontFamily: "'Cormorant Garamond', serif",
-            color: '#fdf8f0',
+            color: '#4e1c1cff',
             fontSize: '0.85rem',
             letterSpacing: '4px',
             textTransform: 'uppercase',
-            margin: 0
+            margin: '10px 0px 20px 0px'
           }}>
             Together with their families
           </p>
         </motion.div>
-
-        {/* SPACER — couple faces visible here */}
-        <div style={{ flex: 1, minHeight: '180px' }} />
 
         {/* BOTTOM — frosted glass block */}
         <motion.div
@@ -101,7 +99,7 @@ export default function HeroSlide() {
             border: '1px solid rgba(201, 148, 42, 0.3)',
             borderRadius: '16px',
             padding: '24px 24px 36px',
-            margin: '0 16px',
+            margin: '0 16px 320px 16px',
             textAlign: 'center',
             boxShadow: '0 8px 32px 0 rgba(0, 0, 0, 0.37)'
           }}

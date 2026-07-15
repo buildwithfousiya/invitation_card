@@ -89,7 +89,7 @@ export default function CountdownSlide() {
             display: 'grid',
             gridTemplateColumns: 'repeat(4, 1fr)',
             gap: '12px',
-            width: '100%',
+            width: '90%',
             maxWidth: '360px',
             background: 'rgba(15, 8, 2, 0.6)',
             backdropFilter: 'blur(12px)',
@@ -138,7 +138,7 @@ export default function CountdownSlide() {
             fontSize: '1.8rem',
             margin: 0
           }}>
-            Until we say "I Do"
+            The Moment Awaits
           </p>
         </motion.div>
       </div>

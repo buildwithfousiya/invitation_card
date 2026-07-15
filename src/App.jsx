@@ -52,48 +52,14 @@ function App() {
 
   const events = [
     {
-      label: 'THE FIRST HUES OF LOVE',
-      heading: 'Mehendi',
-      headingColor: '#1e5c2a',
-      description: 'Begin with henna, music and beautiful memories.',
-      date: '18 June 2026',
-      time: '02:00 PM onwards',
-      venue: 'Rose Garden Resort, New Delhi',
-      dressCode: 'Boho Chic / Vibrant Florals',
-      mapsUrl: 'https://maps.google.com/?q=Rose+Garden+Resort+New+Delhi'
-    },
-    {
-      label: 'THE GOLDEN GLOW',
-      heading: 'Haldi Ceremony',
-      headingColor: '#7a4e00',
-      description: 'Laughter, yellow hues, and auspicious blessings.',
-      date: '19 June 2026',
-      time: '10:00 AM onwards',
-      venue: 'Courtyard Lawn, New Delhi',
-      dressCode: 'Traditional Yellow / Mustard',
-      mapsUrl: 'https://maps.google.com/?q=Courtyard+Lawn+New+Delhi'
-    },
-    {
-      label: 'A SUNSET FEAST',
-      heading: 'Haldi Dinner',
-      headingColor: '#6b1e48',
-      description: 'An evening of delicious delicacies and live music under the stars.',
-      date: '19 June 2026',
-      time: '07:00 PM onwards',
-      venue: 'The Grand Ballroom, New Delhi',
-      dressCode: 'Ethnic Festive / Indo-Western',
-      mapsUrl: 'https://maps.google.com/?q=Grand+Ballroom+New+Delhi'
-    },
-    {
-      label: 'THE HOLY UNION',
-      heading: 'The Wedding',
+      label: 'Bismillah',
+      heading: 'The Nikkah',
       headingColor: '#5a3200',
       description: 'Witness the union of two souls as we step into eternity.',
-      date: '20 June 2026',
-      time: '06:00 PM onwards',
-      venue: 'Royal Pavilion Palace, New Delhi',
-      dressCode: 'Royal Ethnic Wear / Sherwani & Lehenga',
-      mapsUrl: 'https://maps.google.com/?q=Royal+Pavilion+Palace+New+Delhi'
+      date: '25 July 2026',
+      time: '10:00 AM Onwards',
+      venue: 'Khaleej Auditorium, Vengara',
+      mapsUrl: 'https://maps.app.goo.gl/rEiW9NvWRA2p5gvm6'
     }
   ];
 
