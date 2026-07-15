@@ -119,7 +119,7 @@ export default function HeroSlide() {
                 fontSize: '2.6rem',
                 lineHeight: 1.8
               }}>
-                Hazeeb
+                Haseeb
               </span>
               <span style={{
                 fontFamily: "'Cormorant Garamond', serif",
