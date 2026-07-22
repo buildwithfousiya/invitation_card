@@ -3,7 +3,7 @@ import { useCountdown } from '../hooks/useCountdown';
 import { fadeUp, scaleIn } from '../animations';
 
 export default function CountdownSlide() {
-  const { days, hours, minutes, seconds } = useCountdown('2026-07-25T00:00:00');
+  const { days, hours, minutes, seconds } = useCountdown('2026-07-25T10:30:00');
 
   const timeBlocks = [
     { label: 'Days', value: days },
